@@ -1,6 +1,6 @@
 # Hi there, I'm Abdullah Shahid 👋
 
-### Software Engineer · Full Stack Developer · .NET & ASP.NET Core
+### Software Developer · Full Stack Developer · MEAN Developer
 
 *I design before I code — turning business requirements into scalable, user-focused software.*
 
