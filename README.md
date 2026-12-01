@@ -119,11 +119,6 @@
 
 ---
 
-## 🐍 Contribution Activity
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/abdullah2309/abdullah2309/output/github-contribution-grid-snake-dark.svg)
-
----
 
 ## 🌐 Connect With Me
 
