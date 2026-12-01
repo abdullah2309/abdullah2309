@@ -14,8 +14,8 @@
 
 ## 🚀 About Me
 
-- 💻 **Full Stack Developer** with 1+ year of professional software development experience.
-- 🔥 Strongest expertise in **C#, .NET, and ASP.NET Core** — building robust backend systems, REST APIs, and data-driven applications.
+- 💻 **Software Developer** with 1+ year of professional software development experience.
+- 🔥 Strongest expertise in **PHP Laravel, and React** — building robust backend systems, REST APIs, and data-driven applications.
 - 🌐 Comfortable across the full stack — from designing database schemas to crafting responsive frontends.
 - 🏗️ Currently deepening my knowledge of **System Design (HLD & LLD)** and software architecture.
 - 📚 Expanding into **React.js, PHP, and Laravel** for modern, scalable web development.
